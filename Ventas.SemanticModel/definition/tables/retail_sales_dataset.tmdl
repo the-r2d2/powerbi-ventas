@@ -1,0 +1,100 @@
+table retail_sales_dataset
+	lineageTag: 11735d46-48ad-4c6b-bb2f-de5eac57aa55
+
+	column 'Transaction ID'
+		dataType: int64
+		formatString: 0
+		lineageTag: de0ed833-3c7c-4a00-8c9a-fa0854c9723f
+		summarizeBy: count
+		sourceColumn: Transaction ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: b87bc149-056c-4dd7-82dc-6352620619c5
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: 8be79ffc-da2c-45f2-8a5b-5873a1eaee93
+			defaultHierarchy: LocalDateTable_8aa2ea06-646a-4bc3-84fb-8868e695c4ca.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Customer ID'
+		dataType: string
+		lineageTag: dfa3af9b-f187-43de-aca1-1573d4ff8050
+		summarizeBy: none
+		sourceColumn: Customer ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Gender
+		dataType: string
+		lineageTag: be602740-06b1-46e6-939b-3b546473e8ac
+		summarizeBy: none
+		sourceColumn: Gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age
+		dataType: int64
+		formatString: 0
+		lineageTag: 7289eaa0-d81d-4604-8006-318b177f2c4e
+		summarizeBy: sum
+		sourceColumn: Age
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Product Category'
+		dataType: string
+		lineageTag: 04a9e0c9-d020-47d3-b545-796d5361ab2a
+		summarizeBy: none
+		sourceColumn: Product Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quantity
+		dataType: int64
+		formatString: 0
+		lineageTag: 2a6baca5-5eae-4757-9b2a-d0dfcb854b83
+		summarizeBy: sum
+		sourceColumn: Quantity
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Price per Unit'
+		dataType: int64
+		formatString: 0
+		lineageTag: e9d4d7f7-71e7-491e-b692-4d705bda756e
+		summarizeBy: sum
+		sourceColumn: Price per Unit
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total Amount'
+		dataType: int64
+		formatString: 0
+		lineageTag: 41816fc9-11e6-4467-9efb-0168812dc3f6
+		summarizeBy: sum
+		sourceColumn: Total Amount
+
+		annotation SummarizationSetBy = Automatic
+
+	partition retail_sales_dataset = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("\\wsl.localhost\Ubuntu-20.04\home\jesus\maestria\herr-visualizacion\powerbi-ventas\dataset\retail_sales_dataset.csv"),[Delimiter=",", Columns=9, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Transaction ID", Int64.Type}, {"Date", type date}, {"Customer ID", type text}, {"Gender", type text}, {"Age", Int64.Type}, {"Product Category", type text}, {"Quantity", Int64.Type}, {"Price per Unit", Int64.Type}, {"Total Amount", Int64.Type}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+

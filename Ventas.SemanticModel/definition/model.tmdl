@@ -10,5 +10,11 @@ annotation __PBI_TimeIntelligenceEnabled = 1
 
 annotation PBI_ProTooling = ["DevMode"]
 
+annotation PBI_QueryOrder = ["retail_sales_dataset"]
+
+ref table retail_sales_dataset
+ref table DateTableTemplate_4deae34f-3290-4bd1-8f42-cfae97d26144
+ref table LocalDateTable_8aa2ea06-646a-4bc3-84fb-8868e695c4ca
+
 ref cultureInfo en-US
 
