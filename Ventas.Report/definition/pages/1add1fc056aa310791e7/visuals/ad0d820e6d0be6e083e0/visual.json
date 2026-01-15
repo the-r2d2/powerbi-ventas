@@ -17,24 +17,13 @@
           "projections": [
             {
               "field": {
-                "HierarchyLevel": {
+                "Column": {
                   "Expression": {
-                    "Hierarchy": {
-                      "Expression": {
-                        "PropertyVariationSource": {
-                          "Expression": {
-                            "SourceRef": {
-                              "Entity": "retail_sales_dataset"
-                            }
-                          },
-                          "Name": "Variation",
-                          "Property": "Date"
-                        }
-                      },
-                      "Hierarchy": "Date Hierarchy"
+                    "SourceRef": {
+                      "Entity": "retail_sales_dataset"
                     }
                   },
-                  "Level": "Day"
+                  "Property": "Date"
                 }
               },
               "queryRef": "retail_sales_dataset.Date.Variation.Date Hierarchy.Day",
@@ -71,24 +60,13 @@
         "sort": [
           {
             "field": {
-              "HierarchyLevel": {
+              "Column": {
                 "Expression": {
-                  "Hierarchy": {
-                    "Expression": {
-                      "PropertyVariationSource": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Entity": "retail_sales_dataset"
-                          }
-                        },
-                        "Name": "Variation",
-                        "Property": "Date"
-                      }
-                    },
-                    "Hierarchy": "Date Hierarchy"
+                  "SourceRef": {
+                    "Entity": "retail_sales_dataset"
                   }
                 },
-                "Level": "Day"
+                "Property": "Date"
               }
             },
             "direction": "Ascending"
@@ -123,24 +101,13 @@
       {
         "name": "86c48c500234d63aae01",
         "field": {
-          "HierarchyLevel": {
+          "Column": {
             "Expression": {
-              "Hierarchy": {
-                "Expression": {
-                  "PropertyVariationSource": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "retail_sales_dataset"
-                      }
-                    },
-                    "Name": "Variation",
-                    "Property": "Date"
-                  }
-                },
-                "Hierarchy": "Date Hierarchy"
+              "SourceRef": {
+                "Entity": "retail_sales_dataset"
               }
             },
-            "Level": "Day"
+            "Property": "Date"
           }
         },
         "type": "Advanced"

@@ -1,5 +1,5 @@
-relationship 8be79ffc-da2c-45f2-8a5b-5873a1eaee93
+relationship 4ea5c5cf-3356-435d-85b3-6cb0f154629d
 	joinOnDateBehavior: datePartOnly
 	fromColumn: retail_sales_dataset.Date
-	toColumn: LocalDateTable_8aa2ea06-646a-4bc3-84fb-8868e695c4ca.Date
+	toColumn: LocalDateTable_61f32bb2-6525-46ed-ac8d-592a74936090.Date
 

@@ -13,8 +13,8 @@ annotation PBI_ProTooling = ["DevMode"]
 annotation PBI_QueryOrder = ["retail_sales_dataset"]
 
 ref table retail_sales_dataset
-ref table DateTableTemplate_4deae34f-3290-4bd1-8f42-cfae97d26144
-ref table LocalDateTable_8aa2ea06-646a-4bc3-84fb-8868e695c4ca
+ref table DateTableTemplate_5f52ae02-8b78-41b1-910c-a68951745e32
+ref table LocalDateTable_61f32bb2-6525-46ed-ac8d-592a74936090
 
 ref cultureInfo en-US
 
