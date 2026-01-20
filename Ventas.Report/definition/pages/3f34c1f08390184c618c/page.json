@@ -1,0 +1,57 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "3f34c1f08390184c618c",
+  "displayName": "Arturo",
+  "displayOption": "FitToPage",
+  "height": 1056,
+  "width": 816,
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "011160ac0914291130ee",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "retail_sales_dataset"
+              }
+            },
+            "Property": "Gender"
+          }
+        },
+        "type": "Categorical",
+        "howCreated": "User",
+        "objects": {
+          "general": [
+            {
+              "properties": {}
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "pageBinding": {
+    "name": "b50dac2590202093a329",
+    "type": "Default",
+    "parameters": [],
+    "referenceScope": "CrossReport"
+  },
+  "visualInteractions": [
+    {
+      "source": "6e0217c5a4075d00c82e",
+      "target": "6d8486d30500c0c1380c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6d8486d30500c0c1380c",
+      "target": "1759196b14b0491a4bce",
+      "type": "NoFilter"
+    },
+    {
+      "source": "6d8486d30500c0c1380c",
+      "target": "6e0217c5a4075d00c82e",
+      "type": "NoFilter"
+    }
+  ]
+}
