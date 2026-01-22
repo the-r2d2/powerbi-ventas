@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "retail_sales_dataset.Product Category",
-              "nativeQueryRef": "Product Category"
+              "nativeQueryRef": "Categoria de producto",
+              "displayName": "Categoria de producto"
             }
           ]
         },
@@ -50,7 +51,8 @@
                 }
               },
               "queryRef": "Sum(retail_sales_dataset.Total Amount)",
-              "nativeQueryRef": "Suma de Total Amount"
+              "nativeQueryRef": "Cantidad gastada",
+              "displayName": "Cantidad gastada"
             }
           ]
         },
@@ -68,8 +70,9 @@
                 }
               },
               "queryRef": "retail_sales_dataset.Age",
-              "nativeQueryRef": "Age",
-              "active": true
+              "nativeQueryRef": "Edad",
+              "active": true,
+              "displayName": "Edad"
             }
           ]
         },
@@ -92,7 +95,8 @@
                 }
               },
               "queryRef": "Sum(retail_sales_dataset.Quantity)",
-              "nativeQueryRef": "Suma de Quantity"
+              "nativeQueryRef": "Cantidad de productos",
+              "displayName": "Cantidad de productos"
             }
           ]
         }

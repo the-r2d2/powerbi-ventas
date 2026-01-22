@@ -76,42 +76,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "5e757a90bc0c08b43090",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "retail_sales_dataset"
-                  }
-                },
-                "Property": "Total Amount"
-              }
-            },
-            "Function": 0
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "86c48c500234d63aae01",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "retail_sales_dataset"
-              }
-            },
-            "Property": "Date"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

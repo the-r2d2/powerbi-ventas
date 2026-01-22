@@ -46,10 +46,10 @@ table retail_sales_dataset
 		dataType: int64
 		formatString: 0
 		lineageTag: 57768203-dab9-4d7a-af13-88700c94ea27
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: Age
 
-		annotation SummarizationSetBy = Automatic
+		annotation SummarizationSetBy = User
 
 	column 'Product Category'
 		dataType: string
